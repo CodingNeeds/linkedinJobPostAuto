@@ -1,0 +1,79 @@
+.masonry {
+  column-count: var(--masonry-columns);
+  column-gap: var(--masonry-gap);
+  padding: var(--space-6);
+  max-width: var(--max-width-content);
+  margin: 0 auto;
+}
+
+.emptyState {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-16) var(--space-6);
+  text-align: center;
+}
+
+.emptyIcon {
+  width: 80px;
+  height: 80px;
+  margin-bottom: var(--space-6);
+  color: var(--color-text-muted);
+  opacity: 0.5;
+}
+
+.emptyTitle {
+  font-family: var(--font-family-display);
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-2);
+}
+
+.emptyText {
+  font-size: var(--font-size-base);
+  color: var(--color-text-tertiary);
+  max-width: 400px;
+  line-height: var(--line-height-relaxed);
+}
+
+/* Loading State */
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--color-bg-tertiary) 0%,
+    var(--color-bg-secondary) 50%,
+    var(--color-bg-tertiary) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-xl);
+  margin-bottom: var(--masonry-gap);
+  break-inside: avoid;
+}
+
+.skeletonCard {
+  height: 320px;
+}
+
+.skeletonCardTall {
+  height: 400px;
+}
+
+.skeletonCardShort {
+  height: 260px;
+}
+
+@media (max-width: 1024px) {
+  .masonry {
+    padding: var(--space-4);
+  }
+}
+
+@media (max-width: 640px) {
+  .masonry {
+    padding: var(--space-3);
+  }
+}
